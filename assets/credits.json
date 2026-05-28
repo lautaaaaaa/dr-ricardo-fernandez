@@ -1,0 +1,79 @@
+{
+  "doctor-portrait": {
+    "src": "assets/img/doctor-portrait.jpg",
+    "title": "EU smiling mature doctor woman holding stethoscope on flag of European Union background",
+    "creator": "EU-Ukraine cooperation",
+    "creator_url": "https://www.flickr.com/photos/149400054@N04",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/149400054@N04/54436448593",
+    "source": "flickr"
+  },
+  "clinic-interior": {
+    "src": "assets/img/clinic-interior.jpg",
+    "title": "Tudor Arms Hotel, University Circle, Cleveland, OH",
+    "creator": "w_lemay",
+    "creator_url": "https://www.flickr.com/photos/59081381@N03",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/59081381@N03/52981659808",
+    "source": "flickr"
+  },
+  "spine-surgery": {
+    "src": "assets/img/spine-surgery.jpg",
+    "title": "Wockhardt Hospitals,Bangalore, Front view",
+    "creator": "WockhardtHospitals",
+    "creator_url": "https://www.flickr.com/photos/36335036@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/36335036@N02/3358914367",
+    "source": "flickr"
+  },
+  "medical-team": {
+    "src": "assets/img/medical-team.jpg",
+    "title": "110910-N-8377A-084",
+    "creator": "ResoluteSupportMedia",
+    "creator_url": "https://www.flickr.com/photos/29456680@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/29456680@N06/6148754959",
+    "source": "flickr"
+  },
+  "brain-scan": {
+    "src": "assets/img/brain-scan.jpg",
+    "title": "Tribute To Guitarist Pat Martino - Scan/Edit 03 07",
+    "creator": "Mikey G Ottawa",
+    "creator_url": "https://www.flickr.com/photos/14813074@N00",
+    "license": "by-nc-nd",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/14813074@N00/374910126",
+    "source": "flickr"
+  },
+  "hero-bg": {
+    "src": "assets/img/hero-bg.jpg",
+    "title": "Zapping from a different angle...",
+    "creator": "IndyDina with Mr. Wonderful",
+    "creator_url": "https://www.flickr.com/photos/68982768@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/68982768@N00/492937190",
+    "source": "flickr"
+  },
+  "research": {
+    "src": "assets/img/research.jpg",
+    "title": "IMG_1632",
+    "creator": "NathanF",
+    "creator_url": "https://www.flickr.com/photos/93851844@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/93851844@N00/2196764544",
+    "source": "flickr"
+  }
+}

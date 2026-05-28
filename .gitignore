@@ -1,0 +1,9 @@
+# Dev only
+tools/
+assets/photos/source/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
